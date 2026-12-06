@@ -4,7 +4,7 @@ Static two-page site for the first **Prana Party**, a free virtual Soma+IQ™ br
 gathering hosted by **Luisa Fernanda** and **Ali C. Hantal**, brought to you by
 **@ Bliss Foundation**.
 
-**Event:** Friday, October 23, 2026 · 5:30 PM to 7:30 PM EDT · Online · Free · All levels welcome
+**Event:** Thursday, December 17, 2026 · 7:00 PM to 9:00 PM EST · Online · Free · All levels welcome
 
 `specs.md` is the full living specification — read it first.
 

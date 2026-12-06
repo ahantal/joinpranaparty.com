@@ -4,14 +4,14 @@ PRODID:-//Prana Party//JoinPranaParty.com//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:prana-party-2026-10-23@joinpranaparty.com
-DTSTAMP:20260925T120000Z
-DTSTART:20261023T213000Z
-DTEND:20261023T233000Z
-SUMMARY:Prana Party: Free Virtual Breathwork Gathering
+UID:prana-party-2026-12-17@joinpranaparty.com
+DTSTAMP:20261206T120000Z
+DTSTART:20261218T000000Z
+DTEND:20261218T020000Z
+SUMMARY:Prana Party: Free Virtual Soma+IQ™ Breathwork Gathering
 LOCATION:Online via Zoom
-URL:https://us02web.zoom.us/j/83428358590?pwd=v2t4Lq0LtSc3IpX0EaN077d9mc6G2v.1
-DESCRIPTION:Prana Party\n\nA free virtual breathwork gathering hosted by Luisa Fernanda and Ali C. Hantal.\n\nJoin on Zoom:\nhttps://us02web.zoom.us/j/83428358590?pwd=v2t4Lq0LtSc3IpX0EaN077d9mc6G2v.1\n\nPrepare for Prana Party:\nhttps://joinpranaparty.com/prepare/\n\nBreathe. Connect. Celebrate.
+URL:https://us06web.zoom.us/j/9747427295?pwd=MEpDL0NvZW5hTlh5Q0wxem1WUjMrdz09
+DESCRIPTION:Prana Party\n\nA free virtual Soma+IQ™ breathwork gathering hosted by Luisa Fernanda and Ali C. Hantal.\n\nJoin on Zoom:\nhttps://us06web.zoom.us/j/9747427295?pwd=MEpDL0NvZW5hTlh5Q0wxem1WUjMrdz09\n\nPrepare for Prana Party:\nhttps://joinpranaparty.com/prepare/\n\nBreathe. Connect. Celebrate.
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

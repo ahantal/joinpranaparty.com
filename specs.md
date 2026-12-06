@@ -3,10 +3,10 @@
 Living spec for **JoinPranaParty.com**. Update this file whenever content, structure,
 or deployment changes.
 
-- **Last updated:** 2026-09-23
+- **Last updated:** 2026-12-06
 - **Live URL:** https://joinpranaparty.com/  ·  Prep page: https://joinpranaparty.com/prepare/
 - **Repo:** https://github.com/ahantal/joinpranaparty.com
-- **Status:** Live, set up for **Friday, October 23, 2026**, Zoom link and calendar buttons live since 2026-09-25 (see §8). **Changing the date, time, or Zoom link? Use the [event-update checklist](#16-event-update-checklist).** Open items: [§14](#14-open-items).
+- **Status:** Live, set up for **Thursday, December 17, 2026, 7:00 to 9:00 PM EST** (Zoom link and calendar buttons on, see §8). **Changing the date, time, or Zoom link? Use the [event-update checklist](#16-event-update-checklist).** Open items: [§14](#14-open-items).
 
 Participant journey: **Discover → Understand → Trust → Register → Save → Prepare → Join.**
 
@@ -27,8 +27,8 @@ extra registration questions, or unrelated @ Bliss Foundation content.
 | --- | --- |
 | Name | **PRANA PARTY** |
 | Descriptor | **A Free Virtual Soma+IQ™ Breathwork Gathering** |
-| Date | **Friday, October 23, 2026** (set 2026-09-24; briefly Saturday, October 24, before that; originally Friday, September 18, 2026) |
-| Time | **5:30 PM to 7:30 PM EDT** (UTC−4; 21:30–23:30 UTC). End time assumed unchanged at 7:30 PM (2 hours); confirm with the site owner. |
+| Date | **Thursday, December 17, 2026** (set 2026-12-06; before that Friday, October 23, 2026, and originally Friday, September 18, 2026) |
+| Time | **7:00 PM to 9:00 PM EST** (UTC−5; 00:00–02:00 UTC on December 18). Confirmed by the site owner. |
 | Location | Online via Zoom |
 | Price | Free |
 | Level | All levels welcome |
@@ -418,7 +418,7 @@ Commit attribution: `Co-Authored-By: Claude Sonnet 5 <noreply@anthropic.com>`.
       `/thankyou/` says the Zoom link and preparation guide are in the confirmation
       email. Needs the Pro plan; text should include date, time, Zoom link, and the
       "How to prepare" summary in §10.
-- [x] **Social-share image** `images/prana-party-social.jpg` regenerated 2026-09-25 for Friday, October 23 (October-only wording, see below).
+- [x] **Social-share image** `images/prana-party-social.jpg` regenerated 2026-12-06 for Thursday, December 17 (Soma+IQ™ wording).
 - [ ] **Real-device end-to-end test** of the new `/thankyou/` flow (verified in Chrome
       against a local copy on 2026-09-24; not yet with a real submit).
 - [ ] If no email arrives, confirm the Web3Forms account email is **verified**.
@@ -453,6 +453,8 @@ Commit attribution: `Co-Authored-By: Claude Sonnet 5 <noreply@anthropic.com>`.
 | 2026-09-24 | Event moved from Saturday, October 24 to **Friday, October 23, 2026**, same time (5:30 to 7:30 PM EDT), in every place listed in §16 (home page meta/OG/Twitter/JSON-LD/hero/band/intro/subject, `/thankyou/` date and calendar constants, `EVENT_END_MS`/`endMs` in all three pages, `prana-party.ics`, README). Zoom link still pending; calendar buttons still off. |
 | 2026-09-25 | October 23 Zoom link added (thank-you page, prepare page, `prana-party.ics`); calendar buttons and the prepare page's Zoom CTA switched on; auto-reply text drafted in §8. |
 | 2026-09-25 | **October-only edits** (Ali does not attend; photo and name stay): no Soma+IQ™ mention anywhere (title, meta, OG/Twitter, JSON-LD, hero, stage text, calendar text, social image; Soma+IQ™ box removed); breathing part 45 minutes (prepare and thank-you; "full 75 minutes"); event slot still 5:30 to 7:30 PM EDT. **Revert for November:** restore page files from git tag `pre-october-2026`; details in the local file `Prana_November_Revert.md`. |
+
+> **2026-12-06 December update:** restored the pre-October page files from tag `pre-october-2026` (Soma+IQ™ wording and box back, breathing part 60 minutes, "the full 90 minutes"), then applied Thursday, December 17, 2026, 7:00 to 9:00 PM EST and Zoom `https://us06web.zoom.us/j/9747427295?pwd=MEpDL0NvZW5hTlh5Q0wxem1WUjMrdz09` in every place listed below: home meta/OG/Twitter/JSON-LD/hero/band/registration intro/subject/`EVENT_END_MS` (`Date.UTC(2026, 11, 18, 2, 0, 0)`), thank-you `EVENT` (`20261218T000000Z`–`20261218T020000Z`, `-05:00` local) and `ZOOM_URL`, prepare `EVENT_END_MS`/`ZOOM_URL`, `prana-party.ics` (UID, DTSTAMP, DTSTART, DTEND, URL, DESCRIPTION). Social card regenerated from the original Soma+IQ™ card with only the date lines redrawn (Mulish Bold 33 px, #3d4032); `og:image`, `twitter:image` and JSON-LD `image` now carry `?v=20261217` so share previews refresh. Web3Forms auto-reply updated by the owner in the dashboard (not changed here).
 
 ## 16. Event-update checklist
 
