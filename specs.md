@@ -3,7 +3,7 @@
 Living spec for **JoinPranaParty.com**. Update this file whenever content, structure,
 or deployment changes.
 
-- **Last updated:** 2026-12-10
+- **Last updated:** 2026-12-11
 - **Live URL:** https://joinpranaparty.com/  ·  Prep page: https://joinpranaparty.com/prepare/
 - **Repo:** https://github.com/ahantal/joinpranaparty.com
 - **Status:** Live, set up for **Thursday, December 17, 2026, 7:00 to 8:30 PM EST** (Zoom link and calendar buttons on, see §8). **Changing the date, time, or Zoom link? Use the [event-update checklist](#16-event-update-checklist).** Open items: [§14](#14-open-items).
@@ -420,7 +420,7 @@ Commit attribution: `Co-Authored-By: Claude Sonnet 5 <noreply@anthropic.com>`.
       email. Needs the Pro plan; text should include date, time, Zoom link, and the
       "How to prepare" summary in §10.
 - [x] **Social-share image** `images/prana-party-social.jpg` regenerated 2026-12-06 for Thursday, December 17 (Soma+IQ™ wording).
-- [ ] **Live test registration for December 17** (one real submit to see the auto-reply): offered 2026-12-06, waiting for the owner to choose the email address.
+- [x] **Live test registration for December 17**: done by the owner on 2026-12-11; registration and confirmation flow confirmed working.
 - [ ] **Real-device end-to-end test** of the new `/thankyou/` flow (verified in Chrome
       against a local copy on 2026-09-24; not yet with a real submit).
 - [ ] If no email arrives, confirm the Web3Forms account email is **verified**.
