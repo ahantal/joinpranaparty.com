@@ -3,7 +3,7 @@
 Living spec for **JoinPranaParty.com**. Update this file whenever content, structure,
 or deployment changes.
 
-- **Last updated:** 2026-12-06
+- **Last updated:** 2026-12-10
 - **Live URL:** https://joinpranaparty.com/  ·  Prep page: https://joinpranaparty.com/prepare/
 - **Repo:** https://github.com/ahantal/joinpranaparty.com
 - **Status:** Live, set up for **Thursday, December 17, 2026, 7:00 to 8:30 PM EST** (Zoom link and calendar buttons on, see §8). **Changing the date, time, or Zoom link? Use the [event-update checklist](#16-event-update-checklist).** Open items: [§14](#14-open-items).
@@ -143,7 +143,7 @@ Both hero/highlight CTAs smooth-scroll to `#register` (respects `prefers-reduced
 
 **Heading:** *Join the Prana Party*
 **Sub (two lines):** *Reserve your spot for our free virtual breathwork gathering on
-Friday, October 23.* / *Register below and we'll give you everything you need to join
+Thursday, December 17.* / *Register below and we'll give you everything you need to join
 the gathering.*
 **Above fields:** *Fields marked with \* are required.*
 
@@ -158,7 +158,7 @@ the gathering.*
 | acknowledgment checkbox \* | `participant_release` | checkbox | Yes — value `Agreed`, never pre-checked |
 
 Hidden inputs: `access_key` `c3595d27-6d11-4842-aa55-2113d1a27bac`,
-`subject` `Prana Party Registration - October 23, 2026`,
+`subject` `Prana Party Registration - December 17, 2026`,
 `from_name` `Prana Party Registration`, plus a `botcheck` honeypot (`display:none`).
 
 ### Participant Acknowledgment & Release (`#acknowledgment`)
@@ -218,9 +218,9 @@ builders) now live in `thankyou/index.html`; **`EVENT.endMs` there must match
 `EVENT_END_MS` in `index.html` and `prepare/index.html`** (update all three for a new
 event). Minimal top bar and the shared footer, like `/prepare/`.
 
-1. **YOU'RE IN! 🎉** · *We're excited to breathe with you.* · **Saturday, October 23,
-   2026 / 5:30 PM to 7:30 PM EDT / Online** · *Come as you are.* (script)
-**2026-09-24: blocks 2 (How to prepare link) and 3 (Join on Zoom) were removed** at the site owner's request; the full preparation guide is in the panel, and the Zoom link reaches registrants through the confirmation email and the calendar entries. Under the calendar buttons: *"The Zoom link is in your confirmation email."*; the preparation guide ends with *"This preparation guide is also included in your confirmation email."* Current order: confirmation → Add to Calendar → preparation guide → reset link. Historical list:
+1. **YOU'RE IN! 🎉** · *We're excited to breathe with you.* · **Thursday, December 17,
+   2026 / 7:00 PM to 8:30 PM EST / Online** · *Come as you are.* (script)
+**2026-09-24: blocks 2 (How to prepare link) and 3 (Join on Zoom) were removed** at the site owner's request; the full preparation guide is in the panel, and the Zoom link reaches registrants through the confirmation email and the calendar entries. Under the calendar buttons: *"The **Zoom link** is included in your confirmation email and calendar event."* (wording since 2026-12-10; before: "…is in your confirmation email."); the preparation guide ends with *"This preparation guide is also included in your confirmation email."* Current order: confirmation → Add to Calendar → preparation guide → reset link. Historical list:
 
 2. **HOW TO PREPARE →** link to `/prepare/` + *"A few simple things to know before we
    breathe together."* — sits directly under "Come as you are.", above the Zoom button.
@@ -252,13 +252,14 @@ with `/prepare/`.
 
 ### Zoom link and calendar (live since 2026-09-25)
 
-The October 23 Zoom link is in place: `ZOOM_URL` (base64) in `thankyou/index.html` and
+The December 17 Zoom link (`https://us06web.zoom.us/j/9747427295?pwd=MEpDL0NvZW5hTlh5Q0wxem1WUjMrdz09`, the same meeting as the @ Bliss `/breathwork` session that evening) is in place: `ZOOM_URL` (base64) in `thankyou/index.html` and
 `prepare/index.html`, and the `URL`/`DESCRIPTION` of `prana-party.ics`. Calendar buttons
 are on (`CALENDAR_READY = true`) and the prepare page's "Ready to breathe?" button turns
 into the Zoom link for registered visitors (`ZOOM_READY = true`). For a future event
 whose link isn't known yet, set both back to `false`.
 
-**Auto-reply text (Web3Forms dashboard, form key `c3595d27-…`), drafted 2026-09-25, "we" voice:**
+**Auto-reply text (Web3Forms dashboard, form key `c3595d27-…`), drafted 2026-09-25, "we" voice.** *Historical (October version).* The owner updated the dashboard text for December 17, 2026 (date, 7:00 to 8:30 PM EST, new Zoom link); the live text is in the Web3Forms dashboard, not copied here.
+
 
 - From Name: `Prana Party`
 - Subject: `You're in: Prana Party, Friday, October 23`
@@ -379,8 +380,8 @@ Content is based on the supplied Somatic Breathwork Session Prep document.
 
 - `<title>`: **Prana Party | Free Virtual Soma+IQ™ Breathwork Gathering**
 - Description: *Join Prana Party, a free virtual Soma+IQ™ breathwork gathering with
-  Luisa Fernanda and Ali C. Hantal on Friday, October 23, 2026 from 5:30 PM to 7:30
-  PM EDT.*
+  Luisa Fernanda and Ali C. Hantal on Thursday, December 17, 2026 from 7:00 PM to 8:30
+  PM EST.*
 - Open Graph + Twitter (`summary_large_image`); `og:image` / `twitter:image` =
   `https://joinpranaparty.com/images/prana-party-social.jpg` (1200×630, contains event
   info). Canonical `https://joinpranaparty.com/`. `theme-color` `#3d4a32`.
@@ -412,13 +413,14 @@ Commit attribution: `Co-Authored-By: Claude Sonnet 5 <noreply@anthropic.com>`.
 
 ## 14. Open items
 
-- [x] **Zoom link for October 23**: added 2026-09-25; calendar buttons and the prepare
-      page's Zoom CTA switched on.
-- [ ] **Web3Forms auto-reply** for this form (key `c3595d27-…`): text drafted in §8 (2026-09-25), to be pasted into the dashboard; until then, although
+- [x] **Zoom link for December 17**: added 2026-12-06; calendar buttons and the prepare
+      page's Zoom CTA on.
+- [x] **Web3Forms auto-reply** set up and updated by the owner for December 17 (confirmed 2026-12-06). Older note: text drafted in §8 (2026-09-25), to be pasted into the dashboard; until then, although
       `/thankyou/` says the Zoom link and preparation guide are in the confirmation
       email. Needs the Pro plan; text should include date, time, Zoom link, and the
       "How to prepare" summary in §10.
 - [x] **Social-share image** `images/prana-party-social.jpg` regenerated 2026-12-06 for Thursday, December 17 (Soma+IQ™ wording).
+- [ ] **Live test registration for December 17** (one real submit to see the auto-reply): offered 2026-12-06, waiting for the owner to choose the email address.
 - [ ] **Real-device end-to-end test** of the new `/thankyou/` flow (verified in Chrome
       against a local copy on 2026-09-24; not yet with a real submit).
 - [ ] If no email arrives, confirm the Web3Forms account email is **verified**.
@@ -453,6 +455,9 @@ Commit attribution: `Co-Authored-By: Claude Sonnet 5 <noreply@anthropic.com>`.
 | 2026-09-24 | Event moved from Saturday, October 24 to **Friday, October 23, 2026**, same time (5:30 to 7:30 PM EDT), in every place listed in §16 (home page meta/OG/Twitter/JSON-LD/hero/band/intro/subject, `/thankyou/` date and calendar constants, `EVENT_END_MS`/`endMs` in all three pages, `prana-party.ics`, README). Zoom link still pending; calendar buttons still off. |
 | 2026-09-25 | October 23 Zoom link added (thank-you page, prepare page, `prana-party.ics`); calendar buttons and the prepare page's Zoom CTA switched on; auto-reply text drafted in §8. |
 | 2026-09-25 | **October-only edits** (Ali does not attend; photo and name stay): no Soma+IQ™ mention anywhere (title, meta, OG/Twitter, JSON-LD, hero, stage text, calendar text, social image; Soma+IQ™ box removed); breathing part 45 minutes (prepare and thank-you; "full 75 minutes"); event slot still 5:30 to 7:30 PM EDT. **Revert for November:** restore page files from git tag `pre-october-2026`; details in the local file `Prana_November_Revert.md`. |
+| 2026-12-06 | **December session**: page files restored from tag `pre-october-2026` (Soma+IQ™ wording and box back, breathing part 60 minutes), then Thursday, December 17, 2026, 7:00 PM EST and the new Zoom link applied in every place in §16; social card regenerated (original card, date lines redrawn), share-image URL versioned `?v=20261217`. Commit `6faade3`. |
+| 2026-12-06 | End time corrected to **8:30 PM EST** (was 9:00 PM) everywhere, including calendar end, cutoffs and the social card; share-image URL `?v=20261217b`. Commit `fe6d7ab`. |
+| 2026-12-10 | `/thankyou/` Zoom note now reads "The **Zoom link** is included in your confirmation email and calendar event." Commit `4020d8c`. |
 
 > **2026-12-06 December update:** restored the pre-October page files from tag `pre-october-2026` (Soma+IQ™ wording and box back, breathing part 60 minutes, "the full 90 minutes"), then applied Thursday, December 17, 2026, 7:00 to 8:30 PM EST and Zoom `https://us06web.zoom.us/j/9747427295?pwd=MEpDL0NvZW5hTlh5Q0wxem1WUjMrdz09` in every place listed below: home meta/OG/Twitter/JSON-LD/hero/band/registration intro/subject/`EVENT_END_MS` (`Date.UTC(2026, 11, 18, 1, 30, 0)`), thank-you `EVENT` (`20261218T000000Z`–`20261218T013000Z`, `-05:00` local) and `ZOOM_URL`, prepare `EVENT_END_MS`/`ZOOM_URL`, `prana-party.ics` (UID, DTSTAMP, DTSTART, DTEND, URL, DESCRIPTION). End time corrected the same day to **8:30 PM EST** (owner): end `20261218T013000Z`, `EVENT_END_MS = Date.UTC(2026, 11, 18, 1, 30, 0)`. Social card regenerated from the original Soma+IQ™ card with only the date lines redrawn (Mulish Bold 33 px, #3d4032); `og:image`, `twitter:image` and JSON-LD `image` now carry `?v=20261217` so share previews refresh. Web3Forms auto-reply updated by the owner in the dashboard (not changed here).
 
