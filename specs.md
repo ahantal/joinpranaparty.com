@@ -3,10 +3,10 @@
 Living spec for **JoinPranaParty.com**. Update this file whenever content, structure,
 or deployment changes.
 
-- **Last updated:** 2026-12-11
+- **Last updated:** 2026-12-18
 - **Live URL:** https://joinpranaparty.com/  ·  Prep page: https://joinpranaparty.com/prepare/
 - **Repo:** https://github.com/ahantal/joinpranaparty.com
-- **Status:** Live, set up for **Thursday, December 17, 2026, 7:00 to 8:30 PM EST** (Zoom link and calendar buttons on, see §8). **Changing the date, time, or Zoom link? Use the [event-update checklist](#16-event-update-checklist).** Open items: [§14](#14-open-items).
+- **Status:** Live, set up for **Thursday, January 21, 2027, 7:00 to 8:30 PM EST** (Zoom link and calendar buttons on, see §8). **Changing the date, time, or Zoom link? Use the [event-update checklist](#16-event-update-checklist).** Open items: [§14](#14-open-items).
 
 Participant journey: **Discover → Understand → Trust → Register → Save → Prepare → Join.**
 
@@ -27,8 +27,8 @@ extra registration questions, or unrelated @ Bliss Foundation content.
 | --- | --- |
 | Name | **PRANA PARTY** |
 | Descriptor | **A Free Virtual Soma+IQ™ Breathwork Gathering** |
-| Date | **Thursday, December 17, 2026** (set 2026-12-06; before that Friday, October 23, 2026, and originally Friday, September 18, 2026) |
-| Time | **7:00 PM to 8:30 PM EST** (UTC−5; 00:00–01:30 UTC on December 18). Confirmed by the site owner. |
+| Date | **Thursday, January 21, 2027** (set 2026-12-18; before that Thursday, December 17, 2026, Friday, October 23, 2026, and originally Friday, September 18, 2026) |
+| Time | **7:00 PM to 8:30 PM EST** (UTC−5; 00:00–01:30 UTC on January 22). Confirmed by the site owner. |
 | Location | Online via Zoom |
 | Price | Free |
 | Level | All levels welcome |
@@ -143,7 +143,7 @@ Both hero/highlight CTAs smooth-scroll to `#register` (respects `prefers-reduced
 
 **Heading:** *Join the Prana Party*
 **Sub (two lines):** *Reserve your spot for our free virtual breathwork gathering on
-Thursday, December 17.* / *Register below and we'll give you everything you need to join
+Thursday, January 21.* / *Register below and we'll give you everything you need to join
 the gathering.*
 **Above fields:** *Fields marked with \* are required.*
 
@@ -158,7 +158,7 @@ the gathering.*
 | acknowledgment checkbox \* | `participant_release` | checkbox | Yes — value `Agreed`, never pre-checked |
 
 Hidden inputs: `access_key` `c3595d27-6d11-4842-aa55-2113d1a27bac`,
-`subject` `Prana Party Registration - December 17, 2026`,
+`subject` `Prana Party Registration - January 21, 2027`,
 `from_name` `Prana Party Registration`, plus a `botcheck` honeypot (`display:none`).
 
 ### Participant Acknowledgment & Release (`#acknowledgment`)
@@ -218,8 +218,8 @@ builders) now live in `thankyou/index.html`; **`EVENT.endMs` there must match
 `EVENT_END_MS` in `index.html` and `prepare/index.html`** (update all three for a new
 event). Minimal top bar and the shared footer, like `/prepare/`.
 
-1. **YOU'RE IN! 🎉** · *We're excited to breathe with you.* · **Thursday, December 17,
-   2026 / 7:00 PM to 8:30 PM EST / Online** · *Come as you are.* (script)
+1. **YOU'RE IN! 🎉** · *We're excited to breathe with you.* · **Thursday, January 21,
+   2027 / 7:00 PM to 8:30 PM EST / Online** · *Come as you are.* (script)
 **2026-09-24: blocks 2 (How to prepare link) and 3 (Join on Zoom) were removed** at the site owner's request; the full preparation guide is in the panel, and the Zoom link reaches registrants through the confirmation email and the calendar entries. Under the calendar buttons: *"The **Zoom link** is included in your confirmation email and calendar event."* (wording since 2026-12-10; before: "…is in your confirmation email."); the preparation guide ends with *"This preparation guide is also included in your confirmation email."* Current order: confirmation → Add to Calendar → preparation guide → reset link. Historical list:
 
 2. **HOW TO PREPARE →** link to `/prepare/` + *"A few simple things to know before we
@@ -252,7 +252,7 @@ with `/prepare/`.
 
 ### Zoom link and calendar (live since 2026-09-25)
 
-The December 17 Zoom link (`https://us06web.zoom.us/j/9747427295?pwd=MEpDL0NvZW5hTlh5Q0wxem1WUjMrdz09`, the same meeting as the @ Bliss `/breathwork` session that evening) is in place: `ZOOM_URL` (base64) in `thankyou/index.html` and
+The January 21, 2027 Zoom link (same as December 17: `https://us06web.zoom.us/j/9747427295?pwd=MEpDL0NvZW5hTlh5Q0wxem1WUjMrdz09`, the same meeting as the @ Bliss `/breathwork` session that evening) is in place: `ZOOM_URL` (base64) in `thankyou/index.html` and
 `prepare/index.html`, and the `URL`/`DESCRIPTION` of `prana-party.ics`. Calendar buttons
 are on (`CALENDAR_READY = true`) and the prepare page's "Ready to breathe?" button turns
 into the Zoom link for registered visitors (`ZOOM_READY = true`). For a future event
@@ -380,7 +380,7 @@ Content is based on the supplied Somatic Breathwork Session Prep document.
 
 - `<title>`: **Prana Party | Free Virtual Soma+IQ™ Breathwork Gathering**
 - Description: *Join Prana Party, a free virtual Soma+IQ™ breathwork gathering with
-  Luisa Fernanda and Ali C. Hantal on Thursday, December 17, 2026 from 7:00 PM to 8:30
+  Luisa Fernanda and Ali C. Hantal on Thursday, January 21, 2027 from 7:00 PM to 8:30
   PM EST.*
 - Open Graph + Twitter (`summary_large_image`); `og:image` / `twitter:image` =
   `https://joinpranaparty.com/images/prana-party-social.jpg` (1200×630, contains event
@@ -458,6 +458,7 @@ Commit attribution: `Co-Authored-By: Claude Sonnet 5 <noreply@anthropic.com>`.
 | 2026-12-06 | **December session**: page files restored from tag `pre-october-2026` (Soma+IQ™ wording and box back, breathing part 60 minutes), then Thursday, December 17, 2026, 7:00 PM EST and the new Zoom link applied in every place in §16; social card regenerated (original card, date lines redrawn), share-image URL versioned `?v=20261217`. Commit `6faade3`. |
 | 2026-12-06 | End time corrected to **8:30 PM EST** (was 9:00 PM) everywhere, including calendar end, cutoffs and the social card; share-image URL `?v=20261217b`. Commit `fe6d7ab`. |
 | 2026-12-10 | `/thankyou/` Zoom note now reads "The **Zoom link** is included in your confirmation email and calendar event." Commit `4020d8c`. |
+| 2026-12-18 | Next session set to **Thursday, January 21, 2027, 7:00 to 8:30 PM EST**, same Zoom link, in every place in §16; social card date line redrawn (`?v=20270121`). New `REG_OPENS_MS` / `EVENT.opensMs` on the three pages (previous session's end): older browser registrations are ignored, so December participants see the form again instead of the thank-you page. |
 
 > **2026-12-06 December update:** restored the pre-October page files from tag `pre-october-2026` (Soma+IQ™ wording and box back, breathing part 60 minutes, "the full 90 minutes"), then applied Thursday, December 17, 2026, 7:00 to 8:30 PM EST and Zoom `https://us06web.zoom.us/j/9747427295?pwd=MEpDL0NvZW5hTlh5Q0wxem1WUjMrdz09` in every place listed below: home meta/OG/Twitter/JSON-LD/hero/band/registration intro/subject/`EVENT_END_MS` (`Date.UTC(2026, 11, 18, 1, 30, 0)`), thank-you `EVENT` (`20261218T000000Z`–`20261218T013000Z`, `-05:00` local) and `ZOOM_URL`, prepare `EVENT_END_MS`/`ZOOM_URL`, `prana-party.ics` (UID, DTSTAMP, DTSTART, DTEND, URL, DESCRIPTION). End time corrected the same day to **8:30 PM EST** (owner): end `20261218T013000Z`, `EVENT_END_MS = Date.UTC(2026, 11, 18, 1, 30, 0)`. Social card regenerated from the original Soma+IQ™ card with only the date lines redrawn (Mulish Bold 33 px, #3d4032); `og:image`, `twitter:image` and JSON-LD `image` now carry `?v=20261217` so share previews refresh. Web3Forms auto-reply updated by the owner in the dashboard (not changed here).
 
@@ -483,4 +484,4 @@ of these together and verify each on the live site:
 6. **Web3Forms auto-reply** (dashboard, not code): date, time, and Zoom link.
 7. **Zoom itself:** the meeting must exist at the new time.
 
-`EVENT_END_MS` (index, prepare) and `EVENT.endMs` (thankyou) must match.
+`EVENT_END_MS` (index, prepare) and `EVENT.endMs` (thankyou) must match. Also set `REG_OPENS_MS` (index, prepare) and `EVENT.opensMs` (thankyou) to the previous session's end.

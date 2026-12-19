@@ -40,7 +40,7 @@
           <p class="eyebrow">You're in! &#127881;</p>
           <h2>We're excited to breathe with you.</h2>
           <p class="success__when">
-            <strong>Thursday, December 17, 2026</strong><br>
+            <strong>Thursday, January 21, 2027</strong><br>
             <strong>7:00 PM to 8:30 PM EST</strong><br>
             Online
           </p>
@@ -174,12 +174,13 @@
   var ZOOM_URL = atob('aHR0cHM6Ly91czA2d2ViLnpvb20udXMvai85NzQ3NDI3Mjk1P3B3ZD1NRXBETDBOdlpXNWhUbGg1UTB3eGVtMVdVak1yZHowOQ==');
   var EVENT = {
     title: 'Prana Party: Free Virtual Soma+IQ™ Breathwork Gathering',
-    startUTC: '20261218T000000Z',
-    endUTC: '20261218T013000Z',
-    startLocal: '2026-12-17T19:00:00-05:00',
-    endLocal: '2026-12-17T20:30:00-05:00',
+    startUTC: '20270122T000000Z',
+    endUTC: '20270122T013000Z',
+    startLocal: '2027-01-21T19:00:00-05:00',
+    endLocal: '2027-01-21T20:30:00-05:00',
     location: 'Online via Zoom',
-    endMs: Date.UTC(2026, 11, 18, 1, 30, 0)
+    endMs: Date.UTC(2027, 0, 22, 1, 30, 0),
+    opensMs: Date.UTC(2026, 11, 18, 1, 30, 0) /* end of the previous event: older registrations are ignored */
   };
   var STORE_KEY = 'pranaPartyRegistered';
 
@@ -213,7 +214,7 @@
   var registered = false;
   try {
     if(localStorage.getItem(STORE_KEY)){
-      if(Date.now() > EVENT.endMs){ localStorage.removeItem(STORE_KEY); }
+      if(Date.now() > EVENT.endMs || Number(localStorage.getItem(STORE_KEY)) < EVENT.opensMs){ localStorage.removeItem(STORE_KEY); }
       else { registered = true; }
     }
   } catch(e){ /* storage unavailable: treat as not registered */ }
